@@ -61,5 +61,5 @@ const artists = [
         id: 10,
         name: "Ondab",
         imgUrl: "https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FozWKj%2FdJMcabzTraP%2FAAAAAAAAAAAAAAAAAAAAAAndH4fIW1G_TYuO3VtuOVaVg2rZ8kLr7xKPoZlvFWJj%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DSSqzf77P3R%252BBX7V5zik66%252F22rzo%253D"
-    },
+    }
 ];
