@@ -686,5 +686,59 @@ const albums = [
                 youtubeId: "CiEFhunG0tw"
             }
         ]
+    },
+    {
+        id: 10,
+        artistId: 10,
+        title: "Ondab",
+        coverUrl: "https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FmLvQg%2FdJMcajx8vwE%2FAAAAAAAAAAAAAAAAAAAAAG9eXhY1u1Z1qz1BlL0p47f6EYeH0O9tI_t6Gg44VXA8%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D5SC9RoXnq5m6k4bhoLrQnwfEXtA%253D",
+        writer: "최이든", // 작성 리스너
+        type: "EP",
+        genre: "힙합/랩",
+        rating: 2.5, // 앨범 평점 (트랙에는 평점 없음)
+        popularity: 50,
+        releaseDate: "2026-12-05",
+        youtubeId: "HXJzNKRdB_Q", // 앨범 대표 재생 링크
+        summary: "로우파이 레트로 웹 감성과 키치한 비주얼 콘셉트를 전자음으로 묶어내려 한 시도는 분명하지만, 기존 디지코어,하이퍼팝에서 이미 숱하게 소비된 클리셰를 얕게 답습하는 수준에 그쳐 아티스트만의 독창적인 세계관이라 부르기는 애매하다. 힙합과 R&B, 하이퍼팝을 오가는 프로듀싱 역시 장르 간 경계를 허문다기보다 중심을 잡지 못한 산만한 절충에 가깝게 느껴졌고, 11분 남짓의 짧은 러닝타임 동안 비슷한 비트 패턴과 얕은 전자음만 반복되다 보니 중독성보다는 청각적 피로감이 먼저 몰려온다. 여기에 트랙 간 사운드와 감정선의 온도 차마저 거의 없어 5곡을 연달아 들을 때 기승전결이나 서사적 진폭이 사라진된 듯 평면적으로 흘러가며, 이전에 발매한 싱글들을 그대로 끼워 넣은 비중이 높아 정식 EP로서의 새로운 가치나 신선함을 보여주지 못하였다. 결정적으로 보컬 믹싱과 로우파이,글리치 질감 처리는 의도되었다라기보다 미숙한 사운드 정돈과 단조로운 보컬 역량을 가리기 위한 얄팍한 포장처럼 들려 전반적인 완성도 면에서 한계를 드러내기에 2.5점으로 매겼다.",
+        scores: [
+            
+        ],
+        tracks: [
+            {
+                num: 1,
+                title: "Fine Tune",
+                credits: "작곡: Ondab / 작사: Ondab",
+                desc: "앨범의 포문을 여는 강렬한 하이퍼팝과 디지코어 사운드 위에 몽환적인 신스 멜로디와 날카로운 전자 비트가 선명한 대비를 이루며 주파수를 미세 조정(Fine Tune)하듯 감정의 초점을 감각적으로 맞춰간다. 가사 역시 혼란과 외부의 소음을 걷어내고 평온과 균형에 맞춰 삶을 조율하겠다는 절제되고 단단한 선언을 담았다. 과열된 유행이나 주변의 소란(typhoon, hype)에 휩쓸리기보다 스스로의 속도와 주파수를 지키려는 주체적인 태도가 선명하게 드러난다.",
+                youtubeId: "a-ZPoWidauk" // 트랙 전용 링크 (앨범 링크와 다르게 지정 가능)
+            },
+            {
+                num: 2,
+                title: "Spin",
+                credits: "작곡: Ondab / 작사: Ondab",
+                desc: "경쾌하고 반복적인 리듬 루프와 시크하면서도 위트 있는 플로우가 어우러져 혼돈 속에서도 중심을 잃지 않고 유영하는 쿨한 분위기를 완성한다. 여기에 변덕스러운 주변의 시선 속에서도 흔들리지 않고 홀로 자립과 성취를 향해 나아가겠다는 냉소적이고 단단한 화법의 가사가 더해지며, \\\"times keep spinning / used to tell me they miss me\\\" 같은 직설적인 표현을 통해 가식 관계를 뒤로하고 스스로의 길을 개척하는 트랙 특유의 매력을 배가시킨다.",
+                youtubeId: "gOAgzFJCTxg" // 트랙 전용 링크 (앨범 링크와 다르게 지정 가능)
+            },
+            {
+                num: 3,
+                title: "360p",
+                credits: "작곡: Ondab / 작사: Ondab",
+                desc: "저해상도 영상과 오래된 컴퓨터 창, 글리치 모티프를 결합한 독창적인 콘셉트 아래 바운스감 넘치는 비트와 맑은 보컬이 조화를 이루며 앨범 전체의 세계관을 상징한다. 선명하지 않고 픽셀이 깨지는 불완전한 화면조차 신성하고 소중하게 받아들이는 역설적 애정 표현이 \\\"we're loving in 360p / you and me, all blocky, all blurry / but i still see every glitch feels holy / every frame low-res, still gold to me\\\" 대목에서 극대화면서, 로우파이한 사운드 질감과 맞물려 진한 여운을 남긴다.",
+                youtubeId: "WmF31lLxt7M" // 트랙 전용 링크 (앨범 링크와 다르게 지정 가능)
+            },
+            {
+                num: 4,
+                title: "Catch me if you can",
+                credits: "작곡: Ondab / 작사: Ondab",
+                desc: "속도감 있는 퍼커션과 리드미컬한 보컬 및 랩 전개가 긴장감을 끌어올리며 붙잡히지 않고 앞으로 나아가는 역동적인 에너지를 뿜어낸다. \\\"catch me if you can, i'm already gone / hoppin' on a plane, i was built to run / never get arrested, can't hold me, please\\\"라는 가사처럼 어떤 구속이나 정체에도 머무르지 않고 끊임없이 이동하며 자유를 사수하려는 도약의 메시지가 질주감 넘치는 비트와 직관적으로 결합해 후반부로 넘어가는 브리지 역할을 톡톡히 해낸다.",
+                youtubeId: "RxOTabf2mx0" // 트랙 전용 링크 (앨범 링크와 다르게 지정 가능)
+            },
+            {
+                num: 5,
+                title: "Too attached",
+                credits: "작곡: Ondab / 작사: Ondab",
+                desc: "앞선 트랙들의 거침없는 질주를 차분하게 가라앉히는 감성적인 무드와 여운 짙은 보컬 톤이 어우러져 EP의 서사를 안정적으로 마무리한다. 특히 \\\"and when i told you that i loved you / i was drunk / now, i'm afraid that you are getting too attached / boy, you better slow it down before you catch\\\" 구절에서 취중 고백 이후 깊어지는 상대의 집착과 애착을 경계하며 거리를 조절하려는 솔직하고 미묘한 감정선이 담백한 사운드 위에 얹히며 깊은 몰입감을 선사한다.",
+                youtubeId: "EcpbGaZkpqA" // 트랙 전용 링크 (앨범 링크와 다르게 지정 가능)
+            }
+        ]
     }
 ];
